@@ -36,7 +36,7 @@ Como um entusiasta de dados, a análise permitiu observar que:
 ---
 
 ## 🚀 Como Executar
-1. Faça o download do arquivo `dashboard_xbox_finalizado.xlsx` presente neste repositório.
+1. Faça o download do arquivo `Desafio-Dio-Totvs` presente neste repositório.
 2. Abra-o no Microsoft Excel (recomenda-se habilitar as macros/atualizações de dados se solicitado).
 3. Utilize os botões de segmentação à esquerda para filtrar os dados.
 
